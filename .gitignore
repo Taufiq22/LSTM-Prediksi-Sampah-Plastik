@@ -1,0 +1,8 @@
+# .gitignore
+# Ignore local work folders
+hasil/
+generate_report.py
+Tugas LSTM Mingguan Muh.Arham.pdf
+TUGAS NYA.txt
+LSTM_Plastik_Hidrodinamika/
+~$*

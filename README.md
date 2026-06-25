@@ -1,6 +1,6 @@
 # 🌊 LSTM untuk Prediksi Akumulasi Konsentrasi Limbah Plastik
 
-Laporan dan program implementasi jaringan saraf tiruan berbasis **Long Short-Term Memory (LSTM)** multi-layer untuk memproyeksikan akumulasi konsentrasi limbah plastik di pesisir menggunakan dataset hidrodinamika laut.
+Repository ini berisi implementasi **Long Short-Term Memory (LSTM)** untuk memproyeksikan akumulasi konsentrasi limbah plastik di pesisir menggunakan dataset hidrodinamika laut.
 
 ---
 
@@ -33,17 +33,11 @@ Model dilatih menggunakan **Huber Loss** untuk mengatasi sensitivitas outlier da
 ## 📁 Struktur Repository
 * 📄 **`LSTM_Hidrodinamika_Plastik.ipynb`**: File notebook Jupyter/Google Colab berisi implementasi algoritma lengkap (pembuatan data sintetis, EDA, training, evaluasi, hingga inferensi 24 jam ke depan).
 * 📄 **`Laporan_LSTM_Hidrodinamika_Plastik.docx`**: Dokumen laporan resmi terformat akademik (Times New Roman, 11pt, spasi 1.15) dengan ulasan mendalam setiap visualisasi.
-* 📁 **`hasil/`**: Folder aset visual grafik evaluasi model:
-  * `gambar_cell_4.png` : Analisis Eksplorasi Data (EDA) & Matriks Korelasi Pearson.
-  * `gambar_cell_8.png` : Kurva Pelatihan (Huber Loss & MAE) untuk mengamati konvergensi model.
-  * `gambar_cell_10.png` : Komparasi Prediksi 1 Jam ke depan, Multi-horizon, dan Scatter Plot aktual vs prediksi.
-  * `gambar_cell_11.png` : Analisis Residual (Uji Homoskedastisitas dan distribusi normalitas galat).
-  * `gambar_cell_12.png` : Simulasi Proyeksi Operasional 24 Jam ke depan (1 Januari 2026).
-
----
-
-## 🛠️ Cara Menjalankan Notebook di Google Colab
-1. Upload file `LSTM_Hidrodinamika_Plastik.ipynb` ke Google Drive kamu.
-2. Buka file melalui **Google Colaboratory**.
-3. Aktifkan akselerasi perangkat keras GPU T4 melalui: **Runtime -> Change runtime type -> T4 GPU -> Save**.
-4. Jalankan setiap sel secara berurutan dengan menekan tombol **Shift + Enter**.
+* 📄 **`data_hidrodinamika_sintetis.csv`**: Dataset hidrodinamika sintetis.
+* 📁 **`model/`**: Bobot model terlatih (`.h5`) dan file konfigurasi evaluasi (`.json`).
+* 📁 **`visualisasi/`**: Aset visual grafik evaluasi model:
+  * `eda_hidrodinamika.png` : Analisis Eksplorasi Data (EDA) & Matriks Korelasi Pearson.
+  * `kurva_training.png` : Kurva Pelatihan (Huber Loss & MAE) untuk mengamati konvergensi model.
+  * `hasil_prediksi_lstm.png` : Komparasi Prediksi 1 Jam ke depan, Multi-horizon, dan Scatter Plot aktual vs prediksi.
+  * `analisis_residual.png` : Analisis Residual (Uji Homoskedastisitas dan distribusi normalitas galat).
+  * `prediksi_24jam.png` : Simulasi Proyeksi Operasional 24 Jam ke depan (1 Januari 2026).
